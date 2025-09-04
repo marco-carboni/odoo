@@ -43,8 +43,8 @@
 # Florian Pose <fp@igh.de>, 2021
 # Robert Förster <hello@suppliot.eu>, 2021
 # Friederike Fasterling-Nesselbosch, 2022
-# Larissa Manderfeld, 2023
 # Niyas Raphy, 2023
+# Larissa Manderfeld, 2023
 # 
 msgid ""
 msgstr ""
@@ -52,7 +52,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-08-16 09:00+0000\n"
 "PO-Revision-Date: 2020-09-07 08:19+0000\n"
-"Last-Translator: Niyas Raphy, 2023\n"
+"Last-Translator: Larissa Manderfeld, 2023\n"
 "Language-Team: German (https://app.transifex.com/odoo/teams/41243/de/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -838,7 +838,7 @@ msgstr "Erlaubter Lagerort"
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_warehouse_orderpoint__allowed_route_ids
 msgid "Allowed Route"
-msgstr ""
+msgstr "Erlaubte Route"
 
 #. module: stock
 #: model:ir.model.fields,help:stock.field_stock_inventory__prefill_counted_quantity
@@ -1775,6 +1775,7 @@ msgstr "Datumsverarbeitung"
 #: model:ir.model.fields,help:stock.field_stock_picking__date_deadline
 msgid "Date Promise to the customer on the top level document (SO/PO)"
 msgstr ""
+"Dem Kunden versprochenes Datum auf Auftragsdokument (Verkauf-/Kaufauftrag)"
 
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_move__date
@@ -1806,7 +1807,7 @@ msgstr "Frist"
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.view_picking_internal_search
 msgid "Deadline exceed or/and by the scheduled"
-msgstr ""
+msgstr "Frist überschreiten oder/und bis zum geplanten Datum"
 
 #. module: stock
 #: code:addons/stock/models/stock_move.py:0
@@ -2295,7 +2296,7 @@ msgstr "E-Mail Bestätigung"
 #: model:ir.model.fields,field_description:stock.field_res_company__stock_move_email_validation
 #: model:ir.model.fields,field_description:stock.field_res_config_settings__stock_move_email_validation
 msgid "Email Confirmation picking"
-msgstr ""
+msgstr "E-Mail-Bestätigung für Kommissionierung"
 
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
@@ -3040,12 +3041,12 @@ msgstr "Sofortige Lieferung"
 #. module: stock
 #: model:ir.model,name:stock.model_stock_immediate_transfer_line
 msgid "Immediate Transfer Line"
-msgstr ""
+msgstr "Sofortige Lieferungszeile"
 
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_immediate_transfer__immediate_transfer_line_ids
 msgid "Immediate Transfer Lines"
-msgstr ""
+msgstr "Sofortige Lieferungszeilen"
 
 #. module: stock
 #: code:addons/stock/models/stock_picking.py:0
@@ -3100,7 +3101,7 @@ msgstr "Zugangsdatum"
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.report_product_product_replenishment
 msgid "Incoming Draft Transfer"
-msgstr ""
+msgstr "Entwurf des Eingangstransfers"
 
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_warehouse__reception_steps
@@ -3196,16 +3197,18 @@ msgid "Invalid domain left operand %s"
 msgstr "Ungültiger linker Domain-Operand %s"
 
 #. module: stock
-#: code:addons/stock/models/product.py:0
+#: code:addons/stock/models/product.py:0 code:addons/stock/models/product.py:0
 #, python-format
 msgid "Invalid domain operator %s"
 msgstr "Ungültiger Domain-Operator %s"
 
 #. module: stock
-#: code:addons/stock/models/product.py:0
+#: code:addons/stock/models/product.py:0 code:addons/stock/models/product.py:0
 #, python-format
-msgid "Invalid domain right operand %s"
-msgstr "Ungültiger rechter Domain-Operand %s"
+msgid "Invalid domain right operand '%s'. It must be of type Integer/Float"
+msgstr ""
+"Ungültiger rechter Bereichsoperand „%s“. Er muss vom Typ "
+"Ganzzahl/Gleitkommazahl sein."
 
 #. module: stock
 #: code:addons/stock/models/product.py:0
@@ -3332,7 +3335,7 @@ msgstr "Lagerbestand zum Zeitpunkt"
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_inventory_line__is_editable
 msgid "Is Editable"
-msgstr ""
+msgstr "Ist Editierbar"
 
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_inventory__message_is_follower
@@ -3386,6 +3389,16 @@ msgstr ""
 #: model:ir.model.fields,field_description:stock.field_stock_move__is_quantity_done_editable
 msgid "Is quantity done editable"
 msgstr "Ist die erledigte Menge editierbar"
+
+#. module: stock
+#: code:addons/stock/models/stock_move_line.py:0
+#, python-format
+msgid ""
+"It is not allowed to import reserved quantity, you have to use the quantity "
+"directly."
+msgstr ""
+"Es ist nicht möglich, reservierte Mengen zu importieren. Sie müssen die "
+"Menge direkt verwenden."
 
 #. module: stock
 #: code:addons/stock/models/stock_quant.py:0
@@ -4481,7 +4494,7 @@ msgstr "Ausgehend"
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.report_product_product_replenishment
 msgid "Outgoing Draft Transfer"
-msgstr ""
+msgstr "Entwurf des Ausgangstransfers"
 
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_warehouse__delivery_steps
@@ -4569,7 +4582,7 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:stock.view_quant_package_form
 #: model_terms:ir.ui.view,arch_db:stock.view_quant_package_tree
 msgid "Package"
-msgstr "Verpackung"
+msgstr "Paket"
 
 #. module: stock
 #: model:ir.actions.report,name:stock.action_report_quant_package_barcode_small
@@ -4602,7 +4615,7 @@ msgstr "Verpackungslevel"
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_picking__package_level_ids_details
 msgid "Package Level Ids Details"
-msgstr ""
+msgstr "Details zu den Verpackungslevel-IDs"
 
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.quant_package_search_view
@@ -4744,7 +4757,7 @@ msgstr "Vorgangstyp"
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_rule__picking_type_code_domain
 msgid "Picking Type Code Domain"
-msgstr ""
+msgstr "Codebereich für Kommissionierungstypen"
 
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.vpicktree
@@ -5245,18 +5258,24 @@ msgid ""
 "Quants are auto-deleted when appropriate. If you must manually delete them, "
 "please ask a stock manager to do it."
 msgstr ""
+"Quants werden bei Bedarf automatisch gelöscht. Wenn Sie sie manuell löschen "
+"müssen, bitten Sie bitte einen Lagerverwalter, dies zu tun."
 
 #. module: stock
 #: code:addons/stock/models/stock_quant.py:0
 #, python-format
 msgid "Quant's creation is restricted, you can't do this operation."
 msgstr ""
+"Mengenerstellung ist eingeschränkt, Sie können diesen Vorgang nicht "
+"durchführen"
 
 #. module: stock
 #: code:addons/stock/models/stock_quant.py:0
 #, python-format
 msgid "Quant's editing is restricted, you can't do this operation."
 msgstr ""
+"Mengenbearbeitung ist eingeschränkt, Sie können diesen Vorgang nicht "
+"durchführen."
 
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_product_replenish__quantity
@@ -5533,7 +5552,7 @@ msgstr "Registrieren von Losnummern, Paketen, Lagerorten"
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_procurement_group__stock_move_ids
 msgid "Related Stock Moves"
-msgstr ""
+msgstr "Zugehörige Bestandsbewegungen"
 
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.view_picking_internal_search
@@ -5573,7 +5592,7 @@ msgstr "Minimale Nachbestellmenge"
 #: model_terms:ir.ui.view,arch_db:stock.stock_reorder_report_search
 #: model_terms:ir.ui.view,arch_db:stock.warehouse_orderpoint_search
 msgid "Reordering Rule"
-msgstr ""
+msgstr "Nachbestellregeln"
 
 #. module: stock
 #: model:ir.actions.act_window,name:stock.action_orderpoint
@@ -5632,12 +5651,12 @@ msgstr "Aufstockbericht"
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.stock_reorder_report_search
 msgid "Replenishment Report Search"
-msgstr ""
+msgstr "Aufstockberichtssuche"
 
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.stock_report_view_search
 msgid "Report Quantity"
-msgstr ""
+msgstr "Berichtsmenge"
 
 #. module: stock
 #: model:ir.ui.menu,name:stock.menu_warehouse_report
@@ -5743,7 +5762,7 @@ msgstr "Rücklieferschein"
 #. module: stock
 #: model:ir.model,name:stock.model_stock_return_picking_line
 msgid "Return Picking Line"
-msgstr ""
+msgstr "Retourenkommissionierungslinie"
 
 #. module: stock
 #: code:addons/stock/wizard/stock_picking_return.py:0
@@ -5774,7 +5793,7 @@ msgstr "Route"
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_rule__route_company_id
 msgid "Route Company"
-msgstr ""
+msgstr "Route des Unternehmen"
 
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_rule__route_sequence
@@ -5821,7 +5840,7 @@ msgstr ""
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_rule__rule_message
 msgid "Rule Message"
-msgstr ""
+msgstr "Regelnachricht"
 
 #. module: stock
 #: model:ir.actions.act_window,name:stock.action_rules_form
@@ -6201,7 +6220,7 @@ msgstr "Detaillierte Vorgänge anzeigen"
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_package_level__show_lots_m2o
 msgid "Show Lots M2O"
-msgstr ""
+msgstr "M20-Lose anzeigen"
 
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_package_level__show_lots_text
@@ -6280,7 +6299,7 @@ msgstr "Schlummerdatum"
 #. module: stock
 #: model:ir.model,name:stock.model_stock_orderpoint_snooze
 msgid "Snooze Orderpoint"
-msgstr ""
+msgstr "Bestellpunkt schlummern"
 
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_orderpoint_snooze__predefined_date
@@ -6461,7 +6480,7 @@ msgstr "Lagerpaket Zielort"
 #. module: stock
 #: model:ir.model,name:stock.model_stock_package_level
 msgid "Stock Package Level"
-msgstr ""
+msgstr "Bestand Paketlevel"
 
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_res_partner__picking_warn
@@ -6500,7 +6519,7 @@ msgstr "Lagerregel"
 #. module: stock
 #: model:ir.actions.act_window,name:stock.action_stock_rules_report
 msgid "Stock Rules Report"
-msgstr ""
+msgstr "Bericht über Bestandsregeln"
 
 #. module: stock
 #: model:ir.model,name:stock.model_stock_rules_report
@@ -6510,12 +6529,12 @@ msgstr "Bericht über die Bestandsregeln"
 #. module: stock
 #: model:ir.model,name:stock.model_stock_track_confirmation
 msgid "Stock Track Confirmation"
-msgstr ""
+msgstr "Bestand Verfolgungsbestätigung"
 
 #. module: stock
 #: model:ir.model,name:stock.model_stock_track_line
 msgid "Stock Track Line"
-msgstr ""
+msgstr "Bestand Verfolgungslinie"
 
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_picking__move_ids_without_package
@@ -6602,6 +6621,9 @@ msgid ""
 "Trigger Another Rule: the system will try to find a stock rule to bring the products in the source location. The available stock will be ignored.\n"
 "Take From Stock, if Unavailable, Trigger Another Rule: the products will be taken from the available stock of the source location.If there is no stock available, the system will try to find a  rule to bring the products in the source location."
 msgstr ""
+"Aus dem Bestand nehmen: Die Produkte werden aus dem verfügbaren Bestand des Herkunftsstandortes entnommen.\n"
+"Eine andere Regel auslösen: Das System wird versuchen, eine Bestandsregel zu finden, um die Produkte an den Herkunftsstandort zu bringen. Der verfügbare Bestand wird ignoriert.\n"
+"Aus dem Bestand nehmen, wenn nicht verfügbar, andere Regel auslösen: Die Produkte werden aus dem verfügbaren Bestand des Herkunftsstandortes entnommen; wenn kein Bestand verfügbar ist, versucht das System, eine Regel zu finden, um die Produkte an den Herkunftsstandort zu bringen."
 
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.view_warehouse
@@ -7102,6 +7124,16 @@ msgstr ""
 "Mengen dieses Produkts gibt, die einem anderen Unternehmen gehören."
 
 #. module: stock
+#: code:addons/stock/models/product.py:0
+#, python-format
+msgid ""
+"This product's company cannot be changed as long as there are stock moves of"
+" it belonging to another company."
+msgstr ""
+"Das Unternehmen dieses Produkts kann nicht geändert werden, solange es "
+"Bestandsbewegungen gibt, die einem anderen Unternehmen gehören."
+
+#. module: stock
 #: model:ir.model.fields,help:stock.field_stock_change_product_qty__new_quantity
 msgid ""
 "This quantity is expressed in the Default Unit of Measure of the product."
@@ -7287,7 +7319,7 @@ msgstr "Nachverfolgung"
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_track_confirmation__tracking_line_ids
 msgid "Tracking Line"
-msgstr ""
+msgstr "Verfolgungszeile"
 
 #. module: stock
 #: model:ir.model,name:stock.model_stock_picking
@@ -7344,6 +7376,8 @@ msgstr "Transfers für Gruppen"
 msgid ""
 "Transfers that are late on scheduled time or one of pickings will be late"
 msgstr ""
+"Verspätete Transfers zur geplanten Zeit oder eine der Abholungen werden "
+"verspätet sein"
 
 #. module: stock
 #: model:ir.model.fields.selection,name:stock.selection__stock_location__usage__transit
@@ -7476,7 +7510,7 @@ msgstr "Mengeneinheiten"
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_product_replenish__product_uom_id
 msgid "Unit of measure"
-msgstr ""
+msgstr "Maßeinheit"
 
 #. module: stock
 #: code:addons/stock/models/stock_quant.py:0
@@ -7754,7 +7788,7 @@ msgstr "Einzutragendes Lager"
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.view_warehouse
 msgid "Warehouse view location"
-msgstr ""
+msgstr "Lager Standortansicht"
 
 #. module: stock
 #: code:addons/stock/models/stock_warehouse.py:0
@@ -7786,7 +7820,7 @@ msgstr "Unzureichende Menge warnen"
 #. module: stock
 #: model:ir.model,name:stock.model_stock_warn_insufficient_qty_scrap
 msgid "Warn Insufficient Scrap Quantity"
-msgstr ""
+msgstr "Vor unzureichender Ausschussmenge warnen"
 
 #. module: stock
 #: code:addons/stock/models/stock_move.py:0
@@ -8055,6 +8089,7 @@ msgstr ""
 #, python-format
 msgid "You can not change the type of a product that was already used."
 msgstr ""
+"Sie können nicht den Typ eines Produkts ändern, das bereits benutzt wurde,"
 
 #. module: stock
 #: code:addons/stock/models/stock_move_line.py:0
@@ -8231,8 +8266,10 @@ msgstr ""
 #. module: stock
 #: code:addons/stock/models/stock_move.py:0
 #, python-format
-msgid "You cannot split a stock move that has been set to 'Done'."
-msgstr "Sie können eine auf 'Erledigt' gesetzte Lagerbewegung nicht teilen."
+msgid "You cannot split a stock move that has been set to 'Done' or 'Cancel'."
+msgstr ""
+"Sie können eine auf „Erledigt“ oder „Storniert“ gesetzte Lagerbuchung nicht "
+"aufteilen."
 
 #. module: stock
 #: code:addons/stock/models/stock_quant.py:0

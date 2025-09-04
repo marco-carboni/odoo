@@ -64,6 +64,12 @@ msgstr "\" Alarm mit einem"
 #. module: website
 #: code:addons/website/models/website_rewrite.py:0
 #, python-format
+msgid "\"URL from\" can not be empty."
+msgstr "„URL von“ darf nicht leer sein."
+
+#. module: website
+#: code:addons/website/models/website_rewrite.py:0
+#, python-format
 msgid "\"URL to\" can not be empty."
 msgstr "\"Link zu\" darf nicht leer sein."
 
@@ -3894,6 +3900,12 @@ msgid ""
 "will be possible only up to mid 2023. After that, those services won't work "
 "anymore, at all."
 msgstr ""
+"Google hat sowohl seine API von „Universal Analytics“ als auch „Google Sign-"
+"In“ außer Kraft gesetzt. Das bedeutet, dass nur Konten und Schlüssel, die "
+"vor 2020 erstellt wurden, in der Lage sein werden, ihr Analytics-Dashboard "
+"in Odoo (oder jede andere Website) zu integrieren. Dies wird nur bis Mitte "
+"2023 möglich sein. Danach werden diese Dienste überhaupt nicht mehr "
+"funktionieren."
 
 #. module: website
 #: model:ir.model.fields,help:website.field_res_config_settings__google_search_console
@@ -5128,6 +5140,9 @@ msgid ""
 "Make sure to wait if errors keep being shown: sometimes enabling an API "
 "allows to use it immediately but Google keeps triggering errors for a while"
 msgstr ""
+"Warten Sie ab, ob immer wieder Fehler angezeigt werden: Manchmal ist es "
+"möglich, eine API sofort zu aktivieren, aber Google meldet immer wieder "
+"Fehler."
 
 #. module: website
 #. openerp-web
@@ -5162,14 +5177,14 @@ msgstr "Diese Seite verwalten"
 #: code:addons/website/static/src/xml/website.editor.xml:0
 #, python-format
 msgid "Maps JavaScript API"
-msgstr ""
+msgstr "Maps JavaScript API"
 
 #. module: website
 #. openerp-web
 #: code:addons/website/static/src/xml/website.editor.xml:0
 #, python-format
 msgid "Maps Static API"
-msgstr ""
+msgstr "Maps Static API"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_google_map_options
@@ -5313,7 +5328,7 @@ msgstr "Mobil"
 #: code:addons/website/static/src/js/editor/snippets.options.js:0
 #, python-format
 msgid "Mobile Alignment"
-msgstr ""
+msgstr "Mobile Ausrichtung"
 
 #. module: website
 #: model:ir.model.fields,field_description:website.field_website_visitor__mobile
@@ -6029,7 +6044,7 @@ msgstr "Pillen"
 #: code:addons/website/static/src/xml/website.editor.xml:0
 #, python-format
 msgid "Places API"
-msgstr ""
+msgstr "Places-API"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_countdown_options
@@ -6766,7 +6781,7 @@ msgstr "Reihenfolge"
 #: code:addons/website/static/src/xml/website.editor.xml:0
 #, python-format
 msgid "Serve font from Google servers"
-msgstr ""
+msgstr "Schriftart von Google-Server verwenden"
 
 #. module: website
 #: model:ir.model,name:website.model_ir_actions_server
@@ -7577,10 +7592,24 @@ msgstr ""
 
 #. module: website
 #. openerp-web
+#: code:addons/website/static/src/js/editor/snippets.options.js:0
+#, python-format
+msgid ""
+"This font already exists, you can only add it as a local font to replace the"
+" server version."
+msgstr ""
+"Diese Schriftart existiert bereits, Sie können sie nur als lokale Schriftart"
+" hinzufügen, um die Serverversion zu ersetzen."
+
+#. module: website
+#. openerp-web
+#: code:addons/website/static/src/js/editor/snippets.options.js:0
 #: code:addons/website/static/src/xml/website.editor.xml:0
 #, python-format
 msgid "This font is hosted and served to your visitors by Google servers"
 msgstr ""
+"Diese Schriftart wird von Google-Servern gehostet und Ihren Besuchern zur "
+"Verfügung gestellt."
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.bs_debug_view
@@ -7854,6 +7883,13 @@ msgstr "Übergang"
 #, python-format
 msgid "Translate Attribute"
 msgstr "Attribut übersetzen"
+
+#. module: website
+#. openerp-web
+#: code:addons/website/static/src/js/editor/wysiwyg_multizone_translate.js:0
+#, python-format
+msgid "Translate Selection Option"
+msgstr "Option zur Übersetzungsauswahl"
 
 #. module: website
 #. openerp-web
@@ -9615,4 +9651,4 @@ msgstr "Breite"
 #: code:addons/website/static/src/js/editor/snippets.options.js:0
 #, python-format
 msgid "└ Height"
-msgstr ""
+msgstr "└ Höhe"

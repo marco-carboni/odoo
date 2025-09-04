@@ -3,7 +3,6 @@
 # 	* im_livechat_mail_bot
 # 
 # Translators:
-# Friederike Fasterling-Nesselbosch, 2022
 # Sergio Zanchetta <primes2h@gmail.com>, 2023
 # 
 msgid ""
@@ -13,7 +12,7 @@ msgstr ""
 "POT-Creation-Date: 2020-09-01 07:29+0000\n"
 "PO-Revision-Date: 2020-09-07 08:13+0000\n"
 "Last-Translator: Sergio Zanchetta <primes2h@gmail.com>, 2023\n"
-"Language-Team: Italian (https://www.transifex.com/odoo/teams/41243/it/)\n"
+"Language-Team: Italian (https://app.transifex.com/odoo/teams/41243/it/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
@@ -34,9 +33,9 @@ msgid ""
 "application.<br/><br/><b>It's the end of this overview</b>, enjoy "
 "discovering Odoo!"
 msgstr ""
-"Bene, puoi personalizzare le risposte in scatola nell'applicazione live "
-"chat. <br/><br/><b>È la fine di questa panoramica</b>, goditi la scoperta di"
-" Odoo!"
+"Bene, le risposte predefinite possono essere personalizzate "
+"nell'applicazione chat dal vivo. <br/><br/><b>La panoramica è terminata</b>,"
+" divertiti a scoprire Odoo!"
 
 #. module: im_livechat_mail_bot
 #: model:ir.model.fields,field_description:im_livechat_mail_bot.field_mail_bot__id
@@ -84,8 +83,8 @@ msgid ""
 "That's me! 🎉<br/>Try typing <span class=\"o_odoobot_command\">:</span> to "
 "use canned responses."
 msgstr ""
-"Sono io! 🎉 <br/>Prova a digitare <span class=\"o_odoobot_command\">:</span> "
-"per usare le risposte in scatola."
+"Sono io! 🎉 Per utilizzare le risposte predefinite <br/>prova a digitare "
+"<span class=\"o_odoobot_command\">:</span>."
 
 #. module: im_livechat_mail_bot
 #: model:ir.model,name:im_livechat_mail_bot.model_res_users
