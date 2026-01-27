@@ -9,14 +9,14 @@
                     <xpath expr="//button[@name='action_view_project_ids']" position="attributes">
                         <attribute name="string">Project Overview</attribute>
                     </xpath>
-                    <xpath expr="//button[@name='action_view_invoice']" position="before">
-                        <field name="timesheet_count" invisible="1" />
+                    <!-- <xpath expr="//button[@name='action_view_invoice']" position="before">
                         <button type="object"
                            name="action_view_timesheet"
                            class="oe_stat_button"
                            icon="fa-clock-o"
                            attrs="{'invisible': [('timesheet_count', '=', 0)]}"
                            groups="hr_timesheet.group_hr_timesheet_user">
+                            <field name="timesheet_count" invisible="1"/>
                             <div class="o_field_widget o_stat_info">
                                 <span class="o_stat_value">
                                     <field name="timesheet_total_duration" class="mr4" widget="statinfo" nolabel="1"/>
@@ -25,7 +25,7 @@
                                 <span class="o_stat_text">Recorded</span>
                             </div>
                         </button>
-                    </xpath>
+                    </xpath> -->
                 </data>
            </field>
         </record>
